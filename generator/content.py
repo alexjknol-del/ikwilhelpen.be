@@ -536,6 +536,11 @@ PARTNERS = [
         "url": "https://dekeukenbouwer.be/laminaat-keukenblad/",
         "omschrijving": "De Keukenbouwer ontwerpt en bouwt keukens op maat, met showrooms in België.",
     },
+    {
+        "naam": "Technisch lezen",
+        "url": "https://www.nieuwsbegrip.nl/voortgezet-technisch-lezen",
+        "omschrijving": "Nieuwsbegrip biedt lesmateriaal voor begrijpend en voortgezet technisch lezen, gebaseerd op actuele onderwerpen.",
+    },
 ]
 
 FAQ_ITEMS = [
