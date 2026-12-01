@@ -3,6 +3,34 @@
 
 ARTICLES = [
     {
+        "slug": "boren-in-beton-tijdens-een-verbouwing",
+        "title": "Boren in beton tijdens een verbouwing: zo pak je het aan",
+        "excerpt": "Een betonnen muur of plafond laat zich niet doorboren met een gewone boormachine. Met een boorhamer en de juiste boor gaat het vlot en blijft het gat zuiver.",
+        "date_display": "1 december 2026",
+        "date_iso": "2026-12-01",
+        "icon": "🧱",
+        "meta_description": "Boren in beton tijdens een verbouwing: boorhamer of klopboor, de keuze van de boor, veilig werken en een zuiver gat voor plug en anker.",
+        "body": """
+<p>Bij een verbouwing komt beton vaker voor dan gedacht: een plafond waar een lamp aan moet, een draagmuur waar een keukenkast tegen komt, een vloer waar een leuning in verankerd wordt. Beton is veel harder dan baksteen, en wie dat met een gewone klopboor probeert, staat er lang en boekt weinig resultaat.</p>
+<h2>Boorhamer of klopboor</h2>
+<p>Een klopboormachine maakt kleine trillingen, genoeg voor baksteen en kalkzandsteen. Voor gewapend beton is een boorhamer met een SDS-plus-opname beter geschikt. De hamer slaat met meer kracht en de boor kan in de houder vrij heen en weer bewegen, waardoor het boren veel minder moeite kost.</p>
+<h2>De keuze van de boor</h2>
+<p>Een SDS-plus-boor met vier snijkanten loopt rustiger dan een boor met twee snijkanten. Hij blijft beter op koers, raakt minder snel vast op wapeningsstaal en laat een rond, zuiver gat achter. Dat maakt verschil bij een anker of plug die stevig moet vastzitten. Een overzicht van deze boren staat op <a href="https://www.boorkopen.be/betonboor/sds-plus-boor-4-snijder/">https://www.boorkopen.be/betonboor/sds-plus-boor-4-snijder/</a>.</p>
+<h2>Zo gaat het boren vlot</h2>
+<ul>
+<li>Controleer met een leidingzoeker of er geen leidingen of kabels in het beton liggen.</li>
+<li>Begin zonder slag om de plek vast te leggen en schakel daarna de hamerfunctie in.</li>
+<li>Laat de machine het werk doen en druk niet te hard. Te veel druk maakt het boren trager en de boor heter.</li>
+<li>Stuit de boor op wapening, stop dan en kies een plek een paar centimeter verder.</li>
+<li>Trek de boor af en toe terug om het boorstof kwijt te raken.</li>
+</ul>
+<h2>Veilig werken</h2>
+<p>Boorstof van beton bevat kwartsstof. Een stofmasker, een veiligheidsbril en een stofzuiger die het stof direct bij het gat opvangt, zijn geen overbodige luxe. Bij boren boven het hoofd houdt een stofkapje op de boor het meeste vuil tegen.</p>
+<h2>Een zuiver gat voor plug of anker</h2>
+<p>Blaas of zuig het gat na het boren goed uit. Restjes stof onderin het gat zorgen ervoor dat een plug of anker minder grip heeft. Een gat dat precies de juiste diameter heeft, zonder uitgebroken rand, houdt het meeste gewicht.</p>
+""",
+    },
+    {
         "slug": "auto-kopen-in-belgie-en-naar-nederland-halen",
         "title": "Een auto kopen in België en naar Nederland halen",
         "excerpt": "Een auto in België kopen kan voordelig zijn, maar het overbrengen naar Nederland gaat anders dan veel mensen denken. Dit zijn de stappen.",
