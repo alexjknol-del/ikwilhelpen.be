@@ -569,6 +569,16 @@ PARTNERS = [
         "url": "https://www.nieuwsbegrip.nl/voortgezet-technisch-lezen",
         "omschrijving": "Nieuwsbegrip biedt lesmateriaal voor begrijpend en voortgezet technisch lezen, gebaseerd op actuele onderwerpen.",
     },
+    {
+        "naam": "Persoonlijkheidstype test",
+        "url": "https://howwelldoyoureallyknow.com/nl/personality-test/",
+        "omschrijving": "Howwelldoyoureallyknow biedt gratis online tests, waaronder een test naar het eigen persoonlijkheidstype.",
+    },
+    {
+        "naam": "Belgische modemerken",
+        "url": "https://mode-expert.nl/bekende-belgische-kledingmerken/",
+        "omschrijving": "Mode Expert schrijft over mode en kledingmerken, met een overzicht van bekende Belgische merken.",
+    },
 ]
 
 FAQ_ITEMS = [
