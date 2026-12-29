@@ -579,6 +579,51 @@ PARTNERS = [
         "url": "https://mode-expert.nl/bekende-belgische-kledingmerken/",
         "omschrijving": "Mode Expert schrijft over mode en kledingmerken, met een overzicht van bekende Belgische merken.",
     },
+    {
+        "naam": "Spareribs bestellen - Beefensteak",
+        "url": "https://beefensteak.nl/bbq-vlees/spareribs/",
+        "omschrijving": "Beef & Steak verkoopt vlees online, van steaks tot vlees voor de barbecue.",
+    },
+    {
+        "naam": "Duurzame wasbare luiers",
+        "url": "https://www.billenboetiek.nl/",
+        "omschrijving": "Billenboetiek is een webshop voor wasbare luiers, los en in pakketten.",
+    },
+    {
+        "naam": "Luxe safaritent kopen",
+        "url": "https://campsolutions.com/safaritenten/",
+        "omschrijving": "Camp Solutions levert glampingtenten en safaritenten.",
+    },
+    {
+        "naam": "Hoekbanken kopen",
+        "url": "https://deruijtermeubel.nl/banken/hoekbanken/",
+        "omschrijving": "De Ruijtermeubel is een meubelshowroom in Cruquius met banken, fauteuils en tafels.",
+    },
+    {
+        "naam": "Suhr guitar",
+        "url": "https://www.gooise-gitaren.nl/contents/nl/d2056125302_Elektrische-gitaren-van-Suhr.html",
+        "omschrijving": "Gooise Gitaren verkoopt gitaren, waaronder de elektrische gitaren van Suhr.",
+    },
+    {
+        "naam": "uitbesteden linkbuilding",
+        "url": "https://rankingmasters.nl/linkbuilding/uitbesteden/",
+        "omschrijving": "Ranking Masters verzorgt zoekmachineoptimalisatie en linkbuilding voor bedrijven.",
+    },
+    {
+        "naam": "Googelaar",
+        "url": "https://www.richmagic.nl/",
+        "omschrijving": "Rich Magic verzorgt goochelshows voor feesten en bedrijfsevenementen.",
+    },
+    {
+        "naam": "Slaapbank sale",
+        "url": "https://slaapbanken.nl/slaapbank-uitverkoop/",
+        "omschrijving": "Easy Living is specialist in slaapbanken en opklapbedden, met een showroom in Amsterdam.",
+    },
+    {
+        "naam": "Permanent make up verwijderen",
+        "url": "https://undo.nl/pmu-verwijderen/",
+        "omschrijving": "Undo is een kliniek voor laserbehandelingen van de huid.",
+    },
 ]
 
 FAQ_ITEMS = [
